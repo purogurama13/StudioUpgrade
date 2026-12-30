@@ -1,0 +1,17 @@
+B R I C K  W O R K S H O P  V0.2.0.0
+
+0 0 0
+0.2 0.51 0.14 1
+0.49 0.7 0.9
+100
+400
+
+0 0 0 3 3 1 0.189 0.197 0.212 1
+	+NAME Base
+	+SHAPE cylinder
+1 1 1 1 1 6 0.334 0.346 0.369 1
+	+NAME Pole
+	+SHAPE cylinder
+0 0 7 3 3 2 1 0.914 0.628 1
+	+NAME Lamp
+	+LIGHT 1 0.9 0.6 16
